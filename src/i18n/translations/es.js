@@ -135,7 +135,7 @@ export default {
       },
     },
     education: {
-      'graduacao-si': { title: 'Licenciatura en Sistemas de Información', period: 'Feb 2023 → Jul 2026' },
+      'graduacao-si': { title: 'Licenciatura en Sistemas de Información', period: 'Feb 2023 → Dic 2026' },
       'tecnico-web-mobile': { title: 'Técnico en Desarrollo Web y Mobile', period: 'Feb 2021 → Dic 2022' },
       'tecnico-informatica': { title: 'Técnico en Informática', period: 'Sep 2019 → Jul 2021' },
     },

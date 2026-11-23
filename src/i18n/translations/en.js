@@ -135,7 +135,7 @@ export default {
       },
     },
     education: {
-      'graduacao-si': { title: "Bachelor's in Information Systems", period: 'Feb 2023 → Jul 2026' },
+      'graduacao-si': { title: "Bachelor's in Information Systems", period: 'Feb 2023 → Dec 2026' },
       'tecnico-web-mobile': { title: 'Technical Degree in Web & Mobile Development', period: 'Feb 2021 → Dec 2022' },
       'tecnico-informatica': { title: 'Technical Degree in Information Technology', period: 'Sep 2019 → Jul 2021' },
     },

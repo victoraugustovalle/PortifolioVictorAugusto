@@ -135,7 +135,7 @@ export default {
       },
     },
     education: {
-      'graduacao-si': { title: 'Bacharelado em Sistemas de Informação', period: 'Fev 2023 → Jul 2026' },
+      'graduacao-si': { title: 'Bacharelado em Sistemas de Informação', period: 'Fev 2023 → Dez 2026' },
       'tecnico-web-mobile': { title: 'Técnico em Desenvolvimento Web Mobile', period: 'Fev 2021 → Dez 2022' },
       'tecnico-informatica': { title: 'Técnico em Informática', period: 'Set 2019 → Jul 2021' },
     },
