@@ -16,6 +16,7 @@ export default {
     },
     themeToggle: 'Cambiar tema',
     cvDownload: 'Descargar currículum',
+    cvFile: '/pdf/curriculo-es.pdf',
     openMenu: 'Abrir menú',
     closeMenu: 'Cerrar menú',
     navMenuLabel: 'Menú de navegación',

@@ -10,7 +10,9 @@ Portfolio site available in Portuguese (default), English and Spanish. Graduatin
 - [Skills](https://victoraugusto.dev/#skills): frontend, backend, database and tooling stack
 - [Experience](https://victoraugusto.dev/#experience): work history and education timeline
 - [Certifications](https://victoraugusto.dev/#certifications): Google Cloud and AWS credentials
+- [Resume (PDF, English)](https://victoraugusto.dev/pdf/curriculo-en.pdf)
 - [Resume (PDF, Portuguese)](https://victoraugusto.dev/pdf/curriculo.pdf)
+- [Resume (PDF, Spanish)](https://victoraugusto.dev/pdf/curriculo-es.pdf)
 - [LinkedIn](https://www.linkedin.com/in/victor-augusto-developer/)
 - [GitHub](https://github.com/victoraugustovalle)
 

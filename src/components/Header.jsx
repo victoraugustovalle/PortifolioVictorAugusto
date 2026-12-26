@@ -147,7 +147,7 @@ export default function Header() {
 
             {/* CV download */}
             <a
-              href="/pdf/curriculo.pdf"
+              href={t('header.cvFile')}
               download
               className="hidden lg:inline-flex items-center gap-2 px-4 py-2 rounded-xl text-sm font-semibold text-white transition-all duration-200"
               style={{ background: 'var(--accent)', boxShadow: 'var(--shadow-accent)' }}
@@ -212,7 +212,7 @@ export default function Header() {
 
         {/* CV download — destaque, primeira ação do painel mobile */}
         <a
-          href="/pdf/curriculo.pdf"
+          href={t('header.cvFile')}
           download
           onClick={closeMenu}
           className="flex items-center justify-center gap-2 px-4 py-3.5 rounded-xl text-base font-semibold text-white mb-5 transition-all duration-200"
