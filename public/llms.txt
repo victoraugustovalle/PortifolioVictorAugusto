@@ -13,8 +13,15 @@ Portfolio site available in Portuguese (default), English and Spanish. Graduatin
 - [Resume (PDF, English)](https://victoraugusto.dev/pdf/curriculo-en.pdf)
 - [Resume (PDF, Portuguese)](https://victoraugusto.dev/pdf/curriculo.pdf)
 - [Resume (PDF, Spanish)](https://victoraugusto.dev/pdf/curriculo-es.pdf)
+- [Resume (Markdown, English)](https://victoraugusto.dev/curriculo-en.md)
+- [Resume (Markdown, Portuguese)](https://victoraugusto.dev/curriculo.md)
+- [Resume (Markdown, Spanish)](https://victoraugusto.dev/curriculo-es.md)
 - [LinkedIn](https://www.linkedin.com/in/victor-augusto-developer/)
 - [GitHub](https://github.com/victoraugustovalle)
+
+## Publications
+
+- [O futuro no mercado de TI](https://jornaldoburitis.com.br/o-futuro-no-mercado-de-ti): column article (in Portuguese) for the Buritech News column of Jornal do Buritis, a Belo Horizonte newspaper, published September 2026. Covers IT career paths beyond software development (data, cybersecurity, AI, cloud) and Brazil's tech talent shortage.
 
 ## Projects
 

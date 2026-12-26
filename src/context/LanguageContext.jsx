@@ -1,6 +1,7 @@
 import { createContext, useContext, useEffect, useMemo, useState } from 'react';
 import { dictionaries, DEFAULT_LANG, SUPPORTED_LANGS, isSupportedLang } from '../i18n';
 import { events } from '../data/events';
+import { publications } from '../data/publications';
 
 const LanguageContext = createContext();
 
@@ -104,6 +105,20 @@ function setJsonLd(lang) {
         caption: dict.events.alt[event.id],
         inLanguage: HTML_LANG[lang],
         about: { '@id': `${SITE_ORIGIN}/#person` },
+      })),
+      // Artigos publicados em veículos externos — liga a autoria à Person.
+      // inLanguage é o do artigo (fixo), não o idioma ativo do site.
+      ...publications.map((pub) => ({
+        '@type': 'Article',
+        '@id': `${SITE_ORIGIN}/#article-${pub.id}`,
+        headline: pub.headline,
+        url: pub.url,
+        mainEntityOfPage: pub.url,
+        datePublished: pub.datePublished,
+        image: pub.image,
+        inLanguage: pub.inLanguage,
+        author: { '@id': `${SITE_ORIGIN}/#person` },
+        publisher: { '@type': 'Organization', name: pub.publisher.name, url: pub.publisher.url },
       })),
     ],
   };
